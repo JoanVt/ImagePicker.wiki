@@ -1,7 +1,7 @@
 This is the ImagePicker Wiki.
 Here you can find the steps to configure this package and make it work.
 
-Installation
+[Installation](https://github.com/JoanVt/ImagePicker/wiki/Installation)
 
 Configuration PHP
 
