@@ -5,7 +5,7 @@ Here you can find the steps to configure this package and make it work.
 
 Configuration PHP
 
-Configuration JS
+[JS Configuration](https://github.com/JoanVt/ImagePicker/wiki/JS-Modifications)
 
 Author
 
