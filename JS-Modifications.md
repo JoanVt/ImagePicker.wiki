@@ -37,5 +37,5 @@ $.post(this.options.url, {action: 'delete', data: this.options.data, _token:this
 ```
 Replace to this:
 ```
-$.post(this.options.url, {_method: 'delete', data: this.options.data, _token:this.options.data._token ,  file: this.image.name, path:image.path});
+$.post(this.options.url, {_method: 'delete', data: this.options.data, _token:this.options.data._token ,  file: this.image.name, path:this.image.path});
 ```
